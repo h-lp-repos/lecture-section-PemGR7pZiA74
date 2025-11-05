@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+.env/
+
+# Data and index artifacts
+sample_embeddings.jsonl
+metadata_map.json
+*.faiss
+
+# macOS
+.DS_Store
